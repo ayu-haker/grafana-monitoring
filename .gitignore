@@ -2,3 +2,6 @@
 .vs/
 .vscode/
 .idea/
+data/
+.env
+*.log
